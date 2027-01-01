@@ -1,57 +1,57 @@
 {
     "builds/autoLevel5x5.js": {
-        "version": "96145d909465c714f32f3bb69c6da28ceee3ed4a",
+        "version": "72eeb121d3ed0b91b370b7b1944730a57350a0d8",
         "md5": "4be69e5b52aa3d6cb911b94c7c12a9a3",
-        "assetId": 977747445
+        "assetId": 983510978
     },
     "builds/autoLevel5x5Lin.js": {
-        "version": "96145d909465c714f32f3bb69c6da28ceee3ed4a",
+        "version": "72eeb121d3ed0b91b370b7b1944730a57350a0d8",
         "md5": "dd5898b4c8de024b567618d2bcf3569d",
-        "assetId": 977747517
+        "assetId": 983511032
     },
     "builds/autoLevel7x7.js": {
-        "version": "96145d909465c714f32f3bb69c6da28ceee3ed4a",
+        "version": "72eeb121d3ed0b91b370b7b1944730a57350a0d8",
         "md5": "2471aad1441fac5cde01bfb18ee27d2b",
-        "assetId": 977747576
+        "assetId": 983511094
     },
     "builds/autoLevel7x7Lin.js": {
-        "version": "96145d909465c714f32f3bb69c6da28ceee3ed4a",
+        "version": "72eeb121d3ed0b91b370b7b1944730a57350a0d8",
         "md5": "533bcecbb49111cb08d0c298ca25c7c4",
-        "assetId": 977747675
+        "assetId": 983511158
     },
     "builds/base.js": {
-        "version": "96145d909465c714f32f3bb69c6da28ceee3ed4a",
+        "version": "72eeb121d3ed0b91b370b7b1944730a57350a0d8",
         "md5": "706a7960fb1ddbfd1f2e85da2c9e716c",
-        "assetId": 977747743
+        "assetId": 983511207
     },
     "builds/baseLin.js": {
-        "version": "96145d909465c714f32f3bb69c6da28ceee3ed4a",
+        "version": "72eeb121d3ed0b91b370b7b1944730a57350a0d8",
         "md5": "26c73153e998d7b901190bdca9b227cf",
-        "assetId": 977747801
+        "assetId": 983511254
     },
     "builds/default.js": {
-        "version": "96145d909465c714f32f3bb69c6da28ceee3ed4a",
+        "version": "72eeb121d3ed0b91b370b7b1944730a57350a0d8",
         "md5": "a11d2dec0f63853eb2ee7e6f856f4d84",
-        "assetId": 977747872
+        "assetId": 983511331
     },
     "builds/manualBedMesh5x5.js": {
-        "version": "96145d909465c714f32f3bb69c6da28ceee3ed4a",
+        "version": "72eeb121d3ed0b91b370b7b1944730a57350a0d8",
         "md5": "0b2d3cd2ab469c2316413aaf38e87d52",
-        "assetId": 977747940
+        "assetId": 983511382
     },
     "builds/manualBedMesh5x5Lin.js": {
-        "version": "96145d909465c714f32f3bb69c6da28ceee3ed4a",
+        "version": "72eeb121d3ed0b91b370b7b1944730a57350a0d8",
         "md5": "f0b362e5edd81bfc1ea120c754ecfae9",
-        "assetId": 977748012
+        "assetId": 983511439
     },
     "builds/manualBedMesh7x7.js": {
-        "version": "96145d909465c714f32f3bb69c6da28ceee3ed4a",
+        "version": "72eeb121d3ed0b91b370b7b1944730a57350a0d8",
         "md5": "b77b3b2eafaad9c58f3b7c56a1c98a9a",
-        "assetId": 977748075
+        "assetId": 983511493
     },
     "builds/manualBedMesh7x7Lin.js": {
-        "version": "96145d909465c714f32f3bb69c6da28ceee3ed4a",
+        "version": "72eeb121d3ed0b91b370b7b1944730a57350a0d8",
         "md5": "e0038c1b212394cc7552a4b779f55506",
-        "assetId": 977748135
+        "assetId": 983511524
     }
 }
